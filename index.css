@@ -1,0 +1,32 @@
+.navgbar ul{
+    border: 5px black;
+    background-color: wheat;
+    list-style-type: none;
+    margin: 1px;
+    padding: 1px;
+    overflow: hidden;
+
+}
+.navgbar a{
+    color: black;
+    text-decoration: none;
+    display: block;
+    padding: 10px;
+    font-size: 15px;
+}
+.navgar a #home {
+    font-size:300px;
+}
+.navgbar a:hover{
+    background-color: bisque;
+}
+.navgbar li{
+    float: left;
+}
+main{
+    background-color: #0338e6;
+}
+
+
+
+
